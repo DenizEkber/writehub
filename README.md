@@ -47,7 +47,7 @@
 ---
 
 ## 🏗️ Project Structure
-
+bash ``
 WriteHub/
 ├── backend/                    # Laravel backend
 │   ├── app/
