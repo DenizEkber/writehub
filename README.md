@@ -49,28 +49,42 @@
 ## 🏗️ Project Structure
 
 WriteHub/
-├── backend/ # Laravel backend
-│ ├── app/
-│ │ ├── Models/ # Article, User, Comment, Tag, Category
-│ │ ├── Http/Controllers/
-│ │ │ ├── Web/
-│ │ │ └── Api/
-│ │ ├── Policies/
-│ │ └── Services/
-│ ├── database/
-│ │ ├── migrations/
-│ │ └── seeders/
-│ ├── resources/views/ # Blade templates
-│ ├── routes/
-│ │ ├── web.php
-│ │ └── api.php
-│ └── composer.json
-├── mobile/ # Flutter or React Native frontend
-│ ├── lib/ or src/
-│ │ ├── screens/
-│ │ ├── components/
-│ │ └── services/
-│ └── assets/
+├── backend/                    # Laravel backend
+│   ├── app/
+│   │   ├── Models/             # Article, User, Comment, Tag, Category
+│   │   ├── Http/
+│   │   │   ├── Controllers/
+│   │   │   │   ├── Web/       # Web controllers for Blade views
+│   │   │   │   └── Api/       # API controllers for mobile/frontend
+│   │   │   ├── Middleware/
+│   │   │   └── Requests/      # Form request validations
+│   │   ├── Policies/           # Authorization policies
+│   │   └── Services/           # Business logic (search, notifications)
+│   │
+│   ├── database/
+│   │   ├── migrations/
+│   │   └── seeders/
+│   │
+│   ├── resources/
+│   │   ├── views/              # Blade templates for web
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── img/
+│   │
+│   ├── routes/
+│   │   ├── web.php
+│   │   └── api.php
+│   │
+│   └── composer.json
+│
+├── mobile/                     # Flutter or React Native frontend
+│   ├── lib/ or src/
+│   │   ├── screens/            # Home, Article, Profile, Login, etc.
+│   │   ├── components/         # Reusable UI components
+│   │   └── services/           # API service calls
+│   │
+│   └── assets/                 # Images, fonts, icons
+│
 └── README.md
 
 
